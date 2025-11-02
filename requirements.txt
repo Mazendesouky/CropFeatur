@@ -1,3 +1,7 @@
 numpy
 mediapipe
 opencv-python
+uvicorn
+fastapi
+pillow
+
